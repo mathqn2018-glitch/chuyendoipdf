@@ -1,0 +1,8 @@
+{
+  "name": "MathGenius AI",
+  "description": "Nền tảng học Toán thông minh & Chuyển đổi số liệu Math PDF tích hợp Gemini AI. Chuyển đổi hình ảnh/PDF thành LaTeX, giải bài tập và theo dõi tiến độ học tập.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
